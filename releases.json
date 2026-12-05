@@ -1,5 +1,16 @@
 {
-  "extensions": [],
+  "extensions": [
+    {
+      "name": "tasks",
+      "module": "TheBoringTasks",
+      "dev": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/tasks-dev/TheBoringTasks-dev.zip",
+        "sha256": "c1505d83a13ff03ed91e696075c45b7da5ec3e5b9491ff0a6a2073fa2e4bb308",
+        "commit": "1b64646c559c549a218431f12ddd2dad6bde7686",
+        "published": "2026-12-05T14:13:52.964Z"
+      }
+    }
+  ],
   "cli": {
     "version": "0.1.0",
     "files": {
