@@ -18,6 +18,11 @@
     {
       "name": "annotations",
       "module": "TheBoringAnnotations",
+      "stable": {
+        "version": "0.0.1",
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/annotations-v0.0.1/TheBoringAnnotations-0.0.1.zip",
+        "sha256": "0d3575388745d76f017e09f980004ee36d2ae902c3d665b7ec5f4496c66bb233"
+      },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/annotations-dev/TheBoringAnnotations-dev.zip",
         "sha256": "b75e33d9fe7d619525686748da33f4d60fc3a789a40ceda1d510824168bef261",
