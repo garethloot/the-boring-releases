@@ -1,3 +1,32 @@
 {
-  "extensions": []
+  "extensions": [],
+  "cli": {
+    "version": "0.1.0",
+    "files": {
+      "boring-macos-arm64": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/cli-v0.1.0/boring-macos-arm64",
+        "sha256": "553566f1ee146a36ef2bfc0955e291aa73397e5843997f3532cf11ef49658498"
+      },
+      "boring-macos-arm64.sha256": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/cli-v0.1.0/boring-macos-arm64.sha256",
+        "sha256": "88f780e4df9d9eb61f30a04d34e5cbf5b3e93c4ce49033eebaf1c29a854dd444"
+      },
+      "boring-macos-x64": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/cli-v0.1.0/boring-macos-x64",
+        "sha256": "9377942467c8b5cdd845f96ac1f9d56dbeac77a8e28e75d9e7f1c6f747ebb812"
+      },
+      "boring-macos-x64.sha256": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/cli-v0.1.0/boring-macos-x64.sha256",
+        "sha256": "4b619d32d9cc9269083af882079078735d9fcca2697234d32e96521420d4e30d"
+      },
+      "boring-windows-x64.exe": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/cli-v0.1.0/boring-windows-x64.exe",
+        "sha256": "1da4984a66889bfdf89085563d339ff1f0b9c4cc9888c0bf0676616a04ac8be9"
+      },
+      "boring-windows-x64.exe.sha256": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/cli-v0.1.0/boring-windows-x64.exe.sha256",
+        "sha256": "caad596fa5afa0e8c0c48a5c32e57c4f922b82b8ccb8376e1ac358c90e61d433"
+      }
+    }
+  }
 }
