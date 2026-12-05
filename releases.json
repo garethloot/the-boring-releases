@@ -14,7 +14,9 @@
         "commit": "df865e6ad2e66283c66737c8b8b1143f9279368e",
         "published": "2026-12-05T14:20:31.523Z"
       },
-      "gitignoreLines": []
+      "gitignoreLines": [
+        "/the-boring-tasks.settings.json"
+      ]
     },
     {
       "name": "annotations",
@@ -30,7 +32,9 @@
         "commit": "ee60c7655b611bcae1c1397327ddcc5323ea3586",
         "published": "2026-12-05T14:21:36.573Z"
       },
-      "gitignoreLines": []
+      "gitignoreLines": [
+        "/the-boring-annotations.settings.json"
+      ]
     },
     {
       "name": "dryer",
@@ -63,6 +67,8 @@
         "sha256": "6f9c7908e81f1e8a7ab0bce40517528321422c56a2873b397273f80c67dbcefe"
       },
       "gitignoreLines": [
+        "/the-boring-generator.settings.json",
+        "/the-boring-tool.settings.json",
         "/the-boring-tool.auth.user.json",
         "/the-boring-tool.lint.json"
       ]
