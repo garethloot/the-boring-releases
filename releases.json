@@ -53,6 +53,11 @@
         "sha256": "47ae0de3c984d8d50d952ea12c8950b0ac9f747ad473dd460454a8f9e7e9d25e",
         "commit": "8d63529dc92fc9248f5d3b99cd0e51190f78fb91",
         "published": "2026-12-05T14:19:56.607Z"
+      },
+      "stable": {
+        "version": "0.0.2",
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/generator-v0.0.2/TheBoringGenerator-0.0.2.zip",
+        "sha256": "6f9c7908e81f1e8a7ab0bce40517528321422c56a2873b397273f80c67dbcefe"
       }
     }
   ],
