@@ -3,6 +3,11 @@
     {
       "name": "tasks",
       "module": "TheBoringTasks",
+      "stable": {
+        "version": "0.0.3",
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/tasks-v0.0.3/TheBoringTasks-0.0.3.zip",
+        "sha256": "acebcf2115ce55c200af379b5b46dd746984e9e4439a64b3cfd06a15e786b1f4"
+      },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/tasks-dev/TheBoringTasks-dev.zip",
         "sha256": "69b791d2ce5056ac08d22140e7f8b913ba51b253e523efce5d90722da18b2d46",
