@@ -28,6 +28,11 @@
     {
       "name": "dryer",
       "module": "TheBoringDRYer",
+      "stable": {
+        "version": "1.0.1",
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/dryer-v1.0.1/TheBoringDRYer-1.0.1.zip",
+        "sha256": "859111a90b42effd5655532092077b63b00dafb6487a7100581ed539a8c677b5"
+      },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/dryer-dev/TheBoringDRYer-dev.zip",
         "sha256": "2133e737e7156bdf920b05d8de97eca1cf6f1f9deb36e2626f57454981a48777",
