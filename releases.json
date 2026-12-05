@@ -5,9 +5,9 @@
       "module": "TheBoringTasks",
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/tasks-dev/TheBoringTasks-dev.zip",
-        "sha256": "c1505d83a13ff03ed91e696075c45b7da5ec3e5b9491ff0a6a2073fa2e4bb308",
-        "commit": "1b64646c559c549a218431f12ddd2dad6bde7686",
-        "published": "2026-12-05T14:13:52.964Z"
+        "sha256": "69b791d2ce5056ac08d22140e7f8b913ba51b253e523efce5d90722da18b2d46",
+        "commit": "df865e6ad2e66283c66737c8b8b1143f9279368e",
+        "published": "2026-12-05T14:20:31.523Z"
       }
     },
     {
