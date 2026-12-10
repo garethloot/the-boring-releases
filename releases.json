@@ -46,9 +46,9 @@
       },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/dryer-dev/TheBoringDRYer-dev.zip",
-        "sha256": "2133e737e7156bdf920b05d8de97eca1cf6f1f9deb36e2626f57454981a48777",
-        "commit": "6e7646dadc4f56f76d9bc6fc6cb5c2f6f49b0a01",
-        "published": "2026-12-05T14:21:17.006Z"
+        "sha256": "cfd29df2a772231bff4537cb444dfb4e6415c6758a60d731d13fa6214fa2b2c6",
+        "commit": "80984e537b0650e86060c2e9afa60507818d790f",
+        "published": "2026-12-10T22:01:44.864Z"
       },
       "gitignoreLines": []
     },
