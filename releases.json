@@ -28,9 +28,9 @@
       },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/annotations-dev/TheBoringAnnotations-dev.zip",
-        "sha256": "b75e33d9fe7d619525686748da33f4d60fc3a789a40ceda1d510824168bef261",
-        "commit": "ee60c7655b611bcae1c1397327ddcc5323ea3586",
-        "published": "2026-12-05T14:21:36.573Z"
+        "sha256": "17f704bca1da9e7e70838259c18e03bccd805875cc200c4ee411c4b9cfdaefe4",
+        "commit": "b98e580af2337949007f9c03d6105e8c97fdabd2",
+        "published": "2026-12-10T22:03:52.773Z"
       },
       "gitignoreLines": [
         "/the-boring-annotations.settings.json"
