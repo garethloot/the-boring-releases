@@ -77,9 +77,9 @@
       "name": "code",
       "module": "TheBoringCode",
       "stable": {
-        "version": "0.0.2",
-        "url": "https://github.com/garethloot/the-boring-releases/releases/download/code-v0.0.2/TheBoringCode-0.0.2.zip",
-        "sha256": "b9d544954273ceef53efe1c3535801b06f9ba2b6b16f81b45f3f94f688acbb51"
+        "version": "0.0.3",
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/code-v0.0.3/TheBoringCode-0.0.3.zip",
+        "sha256": "c1ec5954b936f587c8fca98b0aace54d06b79ef9bb4695630ad3908673fc616b"
       },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/code-dev/TheBoringCode-dev.zip",
