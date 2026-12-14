@@ -83,9 +83,9 @@
       },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/code-dev/TheBoringCode-dev.zip",
-        "sha256": "4b38cce568f322e0ef3826be1667f1069525cc178040d6929280427a52350445",
-        "commit": "1eabe8fe32e18ba4ddfee3580b3e7b6c840ffed0",
-        "published": "2026-12-14T20:33:12.728Z"
+        "sha256": "08a3a5c5a777bcc4e1434fb42af54293faf90316c6e22157174b6918814d708d",
+        "commit": "dc0256400d2edd1a3dce81655b951eba15630b69",
+        "published": "2026-12-14T20:44:17.581Z"
       },
       "gitignoreLines": []
     }
