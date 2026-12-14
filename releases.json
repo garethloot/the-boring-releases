@@ -72,6 +72,17 @@
         "/the-boring-tool.auth.user.json",
         "/the-boring-tool.lint.json"
       ]
+    },
+    {
+      "name": "code",
+      "module": "TheBoringCode",
+      "dev": {
+        "url": "https://github.com/garethloot/the-boring-releases/releases/download/code-dev/TheBoringCode-dev.zip",
+        "sha256": "be3d97991c6259881a44a8ff17c175195b450cb42c963298026ad39e13f8ea64",
+        "commit": "dab5ab2112d8df1fba5c9621f12f19649116d5e5",
+        "published": "2026-12-14T06:23:59.982Z"
+      },
+      "gitignoreLines": []
     }
   ],
   "cli": {
