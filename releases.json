@@ -10,9 +10,9 @@
       },
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/tasks-dev/TheBoringTasks-dev.zip",
-        "sha256": "b51f59370fae720c0af7bb725e1d1aee0e33f72e9625432eedd6cea8e0c8d8b4",
-        "commit": "276c4a20eb4ebc781cbb165c5ff8550ef35d209e",
-        "published": "2026-12-10T22:00:08.598Z"
+        "sha256": "8566444e80c6cd51616455d8535c49edb4102a6a888e309163f70219ca5c0847",
+        "commit": "6fd73e4d9deae71743127a2bdb82517bdcab8000",
+        "published": "2026-12-19T17:17:58.529Z"
       },
       "gitignoreLines": [
         "/the-boring-tasks.settings.json"
