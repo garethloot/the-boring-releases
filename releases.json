@@ -57,9 +57,9 @@
       "module": "TheBoringGenerator",
       "dev": {
         "url": "https://github.com/garethloot/the-boring-releases/releases/download/generator-dev/TheBoringGenerator-dev.zip",
-        "sha256": "4d123d16d86e3e9de262bb5bd23079884b66459747210ec19255893d5fc1ce9f",
-        "commit": "a679fca9c4662ef9fecefdf2efb2b1b5f35dc9e0",
-        "published": "2026-12-19T21:30:44.123Z"
+        "sha256": "d334d2ca982ff11721bf9e21bf7186d3079d241f6d28f162321be78f3ad16da2",
+        "commit": "5ea342342810a3435254d33d54bf9c36d7379c8d",
+        "published": "2026-12-20T14:20:28.141Z"
       },
       "stable": {
         "version": "0.0.2",
